@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt=BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>A Aventura do Aniversário Surpresa</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+        <img src="cenario.passo-0.png" alt="">
+            <p>Hoje é um dia muito especial para Luna — o dia do seu aniversário! Mas, quando acorda, ela percebe que seu presente sumiu! No lugar, há apenas um bilhete misterioso: “Seu presente está bem escondido. Siga as pistas e prove ser uma verdadeira aventureira. Boa sorte!” </p>
+            <button class="btn-proximo" data-proximo="1"> Começar o Jogo! </button>
+        </div>
+        
+        <div class="passo" id="passo-1">
+            <p>Etapa 1. O Mistério do Quarto - “Sou fonte de luz, mas não sou o sol. Vivo perto da cama, mas não durmo. À noite, brilho sem barulho.”</p>
+            <button class="btn-proximo" data-proximo="2" data-resultado="errado">🕯️ A vela</button>
+             <button class="btn-proximo" data-proximo="3" data-resultado="certo">💡 O abajur</button>
+            
+        </div>
+        
+        <div class="passo" id="passo-2">
+            <p>Enigma 2. O Cheiro da Próxima Etapa - “Onde o doce ganha forma, e o quente faz crescer. Se for ao lugar errado, vai só se aborrecer.”</p>
+           <button class="btn-proximo" data-proximo="3" data-resultado="certo">🍪 O forno da cozinha</button>
+             <button class="btn-proximo" data-proximo="4" data-resultado="errado">🫕 O fogão da cozinha</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+        <p>Enigma 3. O Frio Guardião - “Sou fria por dentro e guardo segredos gelados. Abro a cada instante, mas nunca caminho. Se me deixarem aberta, tudo pode se perder.” Opções:</p>
+         <button class="btn-proximo" data-proximo="4"data-resultado="errado">🧊 O congelador</button>
+             <button class="btn-proximo" data-proximo="5" data-resultado="certo">❄️ A geladeira</button>
+        </div>
+        
+        <div class="passo" id="passo-4">
+            <p>Enigma 4. O Sopro da Natureza - “Tenho cores e perfumes, mas também espinhos e insetos. Se quiser a próxima pista, siga o som do vento.” Opções:</p>
+            <button class="btn-proximo" data-proximo="5"data-resultado="certo">🌷 O jardim</button>
+             <button class="btn-proximo" data-proximo="6"data-resultado="errado">🌿 O vaso de plantas da varanda</button>
+        </div>
+        
+        <div class="passo" id="passo-5">
+            <p>O Tesouro - Debaixo de uma flor amarela, Luna encontra uma caixinha trancada com um cadeado. A chave congelada do congelador encaixa perfeitamente!</p>
+            <button class="btn-proximo" data-proximo="6">Abrir a Caixa Misteriosa</button>
+        </div>
+        
+         <div class="passo" id="passo-6">
+            <img src="cenario-presente.png" alt="">
+          <p> Dentro há um colar em forma de estrela e uma carta especial: “Parabéns, pequena exploradora! Você seguiu as pistas com coragem. Que a curiosidade e a alegria te acompanhem sempre. Feliz Aniversário! 🎂✨”</p>
+         </div>
+
+    </main>
+    <script src="script.js"></script>
+    
+</body>
+</html>
